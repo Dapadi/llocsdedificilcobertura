@@ -68,8 +68,26 @@
         "nuevos": 95,
         "retirados": 107
       }
+    },
+    {
+      "id": "20261210_261211_pue_prov",
+      "archivo_datos": "convocatorias/20261210_261211_pue_prov.json",
+      "nombre_archivo": "261211_pue_prov.pdf",
+      "url_documento": "https://ceice.gva.es/documents/162909733/418513164/261211_pue_prov.pdf",
+      "sha256": "806de870e5f4b5dcece6846272e77b858a0f2355538464c9f9cab5da8bcae93c",
+      "estado": "provisional",
+      "fecha_listado": "2026-12-10",
+      "fecha_nombre_archivo": "2026-12-11",
+      "descargado_en": "2026-12-11T00:23:10Z",
+      "num_puestos": 61,
+      "num_revision": 0,
+      "cambios": {
+        "anterior": "20261126_261127_pue_prov",
+        "nuevos": 53,
+        "retirados": 96
+      }
     }
   ],
-  "ultima": "20261126_261127_pue_prov",
-  "actualizado_en": "2026-11-26T17:47:42Z"
+  "ultima": "20261210_261211_pue_prov",
+  "actualizado_en": "2026-12-11T00:23:10Z"
 }
